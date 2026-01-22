@@ -1,0 +1,30 @@
+[package]
+name = "pls"
+version = "0.1.0"
+edition = "2021"
+description = "Natural language to shell command translator"
+license = "MIT"
+repository = "https://github.com/yourusername/pls"
+keywords = ["cli", "shell", "llm", "natural-language"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# Async runtime
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+
+# HTTP client for API calls
+reqwest = { version = "0.12", features = ["json"] }
+
+# Error handling
+anyhow = "1"
+
+# Serialization for API
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[[bin]]
+name = "pls"
+path = "src/main.rs"

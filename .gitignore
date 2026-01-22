@@ -1,0 +1,40 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.env
+.env.local
+
+# Development
+*.log
+*.tmp
+.cache/
+
+# Build artifacts
+/build/
+/dist/
+
+# Dependencies
+.cargo/
+
+# Temporary files
+*.bak
+*.orig
