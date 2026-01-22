@@ -20,10 +20,17 @@ ls -la█                    <-- command loaded, ready to edit or run
 
 Get a free Groq API key at: https://console.groq.com/keys
 
-### 2. Build the Binary
+### 2. Install the Binary
 
+**Option A: Homebrew (recommended for macOS/Linux)**
 ```bash
-git clone https://github.com/yourusername/pls.git
+brew tap vinaygode/pls
+brew install pls
+```
+
+**Option B: Build from Source**
+```bash
+git clone https://github.com/vinaygode/pls.git
 cd pls
 cargo install --path .
 ```

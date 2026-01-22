@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Natural language to shell command translator"
 license = "MIT"
-repository = "https://github.com/yourusername/pls"
+repository = "https://github.com/vinaygode/pls"
 keywords = ["cli", "shell", "llm", "natural-language"]
 categories = ["command-line-utilities"]
 
